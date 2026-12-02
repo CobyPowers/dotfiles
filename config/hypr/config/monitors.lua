@@ -15,7 +15,7 @@ local function toggle_integrated_monitor(m)
 	if m == nil or m.description == EXTERNAL_MONITOR_DESC then
 		hl.monitor({
 			output = "desc:" .. INTEGRATED_MONITOR_DESC,
-			mode = "2560x1600@60",
+			mode = "2560x1600@144",
 			position = "auto",
 			scale = "1.67",
 			disabled = external_monitor ~= nil,

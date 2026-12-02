@@ -1,5 +1,5 @@
 TERMINAL = "kitty"
 FILE_MANAGER = "nautilus"
 BROWSER = "librewolf"
-EDITOR = "gnome-text-editor --new-window"
+EDITOR = TERMINAL .. " nvim"
 CALCULATOR = "gnome-calculator"
